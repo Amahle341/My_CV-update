@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <title>Portfolio Website</title>
+</head>
+<body>
+    <!--Navbar section-->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">
+                <span>Yander</span>
+            </div>
+            <div class="links">
+                <div class="link"><a href="logo">Home</a></div>
+                <div class="link"><a href="about">About</a></div>
+                <div class="link"><a href="service">Services</a></div>
+                <div class="link"><a href="skills">Skills</a></div>
+                <div class="link"><a href="contact">Contact</a></div>
+            </div>
+            <i class="fa-solid fa-bars hamburg" onclick="hamburg()"></i>
+        </div>
+        <div class="dropdown">
+            <div class="links">
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Services</a>
+                <a href="#">Skills</a>
+                <a href="#">Contact</a>
+                <i class="fa-solid fa-xmark cancel" onclick="cancel()"></i>
+            </div>
+        </div>
+    </nav>
+    <section>
+        <div class="main-container">
+            <div class="image">
+                <img src="img/download (1).jpg" alt="">
+            </div>
+            <div class="content">
+                <h1 data-aos="fade-left">
+                    Hey I'm 
+                    <span>Ayanda</span>
+                </h1>
+                <div class="typewriter">
+                    I'm a 
+                    <span class="typewriter-text">Software Engineer</span>
+                    <label for=""></label>
+                </div>
+                <p>Motivated Software Engineering student with a strong foundation in programming, web development, and problem-solving. Skilled in Python, Django, and modern development practices such as debugging, error handling, and clean code design. Passionate about building efficient, user-focused applications and continuously improving technical and analytical skills. Demonstrates creativity, attention to detail, and a commitment to learning and excellence in every project.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-github"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+                <div class="btn">
+                    <button>Hire me</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!--About Section Start-->
+<section class="about" id="about">
+    <div class="container">
+        <div class="title"><span>About Me</span></div>
+        <div class="about-details">
+            <div class="left">
+                <img src="img/download (1).jpg" alt="">
+            </div>
+            <div class="right">
+                <div class="topic">Coding Is my Passion</div>
+                <p>Software Engineering is my passion because it allows me to turn ideas into real,
+                   functional solutions that make an impact. I’m fascinated by the process of building systems from the ground up analyzing problems, writing clean code, and seeing logic come to life through technology.
+                   What drives me most is the constant opportunity to learn and improve; every challenge teaches me something new about creativity, precision, and persistence. For me,
+                   software engineering isn’t just about coding, it’s about creating, innovating, and continuously evolving in a field that shapes the future.
+                </p>
+                <div class="button">
+                    <button>Download CV</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!--My Skills Section-->
+<section class="skills" id="skills">
+    <div class="title"><span>My Skills</span></div>
+    <div class="skills-details">
+        <div class="text">
+            <div class="topic">
+                Sills Reflects Knowledge
+            </div>
+            <p data-aos="fade-right">I’ve developed a strong foundation in programming and web development, with hands-on experience using Python, HTML, CSS, JavaScript, and Django to build functional and visually appealing projects. I’m skilled in debugging, error handling, and writing clean, efficient code that follows good software design principles. I also have experience working with databases like SQLite and MySQL, managing versions through Git and GitHub, and creating responsive, user-friendly interfaces. Beyond technical ability, I bring strong problem-solving, creativity, and teamwork skills, along with the discipline and adaptability needed to thrive in a fast-paced tech environment.</p>
+            <div class="experience">
+                <div class="num">6</div>
+                <div class="exp">
+                    Months of <br/>
+                    Experience
+                </div>
+            </div>
+        </div>
+        <div class="boxes">
+            <div class="box">
+                <div class="topic">HTML</div>
+                <div class="per">90%</div>
+            </div>
+            <div class="box">
+                <div class="topic">CSS</div>
+                <div class="per">80%</div>
+            </div>
+            <div class="box">
+                <div class="topic">Python</div>
+                <div class="per">79%</div>
+            </div>
+            <div class="box">
+                <div class="topic">SQL</div>
+                <div class="per">60%</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!--My Service Section-->
+<section class="service" id="service">
+  <div class="title"><span>My Services</span></div>
+
+  <div class="boxes">
+
+    <div class="box">
+      <div class="icon"><i class="fas fa-desktop"></i></div>
+      <div class="topic">Web Development</div>
+      <p>I offer professional web development services focused on creating responsive, visually appealing, and user-friendly websites. My work combines creativity with functionality — ensuring each site is fast, secure, and optimized for both desktop and mobile users. I specialize in front-end design using HTML, CSS, and JavaScript, and back-end development with Python and Django. Whether it’s building a personal portfolio, a blog platform, or a business website, I aim to deliver clean, modern designs that reflect each client’s vision while maintaining solid performance and scalability.</p>
+    </div>
+
+    <div class="box">
+      <div class="icon"><i class="fas fa-paint-brush"></i></div>
+      <div class="topic">UI/UX Design</div>
+      <p>Design intuitive interfaces and engaging user experiences, translating client ideas into visually appealing digital products.</p>
+    </div>
+
+    <div class="box">
+      <div class="icon"><i class="fas fa-chart-line"></i></div>
+      <div class="topic">Website Maintenance & Optimization</div>
+      <p>Provide ongoing site updates, bug fixes, SEO improvements, and performance enhancements to keep websites running smoothly.</p>
+    </div>
+
+    <div class="box">
+      <div class="icon"><i class="fas fa-id-badge"></i></div>
+      <div class="topic">Brand Identity Setup</div>
+      <p>Develop consistent brand visuals, including logos, color schemes, and typography, aligning digital presence with client vision.</p>
+    </div>
+
+    <div class="box">
+      <div class="icon"><i class="fas fa-mobile-alt"></i></div>
+      <div class="topic">App Development</div>
+      <p>Design and develop functional mobile or desktop applications using frameworks like React Native or Python (Tkinter/PyQt), transforming ideas into real-world, user-friendly products.</p>
+    </div>
+
+  </div>
+</section>
+
+<!--Contact Me Section-->
+<section class="contact" id="contact">
+    <div class="container">
+        <div class="title">
+            <span>Contact Me</span>
+        </div>
+        <div class="text">
+            <div class="topic">Have Any Project?</div>
+            <p>Let’s bring your ideas to life! Whether you need a modern website, a sleek mobile app, or help building your brand’s digital identity, I’m ready to collaborate. Reach out, share your vision, and let’s create something powerful together.</p>
+            <div class="button">
+                <button>Let's Chat</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!--Footer Section -->
+<footer>
+    <div class="text">
+        <span>Created By
+        <a href="#">ayanda</a>
+        |&#169;2025 All Rights Reserved</span>
+    </div>
+</footer>
+</body>
+</html>
